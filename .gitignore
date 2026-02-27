@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build_output/
+.eggs/
+*.onnx
+*.pt
+*.pth
+userdata/
+.vscode/
+.idea/
